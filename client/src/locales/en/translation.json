@@ -1,0 +1,143 @@
+{
+  "app": {
+    "brand": "AELC Machavaram",
+    "connect": "Connect"
+  },
+  "nav": {
+    "home": "Home",
+    "announcements": "Announcements",
+    "events": "Events",
+    "quiz": "Bible Quiz",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "telugu": "తెలుగు"
+  },
+  "home": {
+    "welcome": "Welcome to AELC Machavaram Connect",
+    "title": "Church updates, events, and Bible learning in one simple place.",
+    "description": "A clean and friendly app for members of all ages to stay close to worship, announcements, and community activities.",
+    "eyebrow": "Today at church",
+    "updatesTitle": "Important Updates",
+    "updatesDescription": "A quick look at what members should know.",
+    "exploreTitle": "Explore",
+    "exploreDescription": "Find what you need quickly.",
+    "highlights": {
+      "sundayLabel": "Sunday Service",
+      "sundayTitle": "Worship and fellowship",
+      "sundayDescription": "Join the church family for prayer, worship, and the word of God.",
+      "sundayMeta": "Every Sunday",
+      "updateLabel": "Update",
+      "updateTitle": "Youth and Sunday School activities",
+      "updateDescription": "Stay informed about upcoming programs for children, youth, and families.",
+      "updateMeta": "This week"
+    },
+    "quick": {
+      "announcements": "Read the latest church notices.",
+      "events": "See upcoming services and gatherings.",
+      "quiz": "Learn scripture through simple quizzes.",
+      "communityTitle": "Community",
+      "community": "Stay connected with church activities."
+    }
+  },
+  "announcements": {
+    "eyebrow": "Church notices",
+    "title": "Announcements",
+    "description": "Clear and timely updates for the congregation.",
+    "offline": "Showing sample notices until the API is available.",
+    "fallback": {
+      "prayer": "Prayer",
+      "eveningPrayer": "Evening prayer meeting",
+      "eveningPrayerDescription": "All members are invited to join the evening prayer meeting at church.",
+      "eveningPrayerMeta": "Friday, 6:30 PM",
+      "notice": "Notice",
+      "choir": "Choir practice",
+      "choirDescription": "Choir members are requested to attend practice after Sunday service.",
+      "choirMeta": "Sunday",
+      "service": "Service",
+      "communion": "Holy Communion service",
+      "communionDescription": "Prepare prayerfully for the upcoming Holy Communion service.",
+      "communionMeta": "First Sunday"
+    }
+  },
+  "events": {
+    "eyebrow": "Calendar",
+    "title": "Upcoming Events",
+    "description": "Plan ahead for services, fellowship, and church programs.",
+    "offline": "Showing sample events until the API is available.",
+    "fallback": {
+      "sun": "Sun",
+      "wed": "Wed",
+      "sat": "Sat",
+      "sundayWorship": "Sunday Worship Service",
+      "bibleStudy": "Bible Study",
+      "youthFellowship": "Youth Fellowship"
+    }
+  },
+  "quiz": {
+    "eyebrow": "Bible learning",
+    "title": "Bible Quiz",
+    "description": "Simple questions to encourage scripture learning.",
+    "offline": "Showing a sample question until the API is available.",
+    "sampleQuestion": "Which book comes first in the New Testament?",
+    "options": {
+      "matthew": "Matthew",
+      "mark": "Mark",
+      "luke": "Luke",
+      "john": "John"
+    },
+    "correct": "Correct. Well done!",
+    "tryAgain": "Try again after reading {{reference}}.",
+    "passage": "the Bible passage"
+  },
+  "auth": {
+    "members": "Members",
+    "memberLogin": "Member Login",
+    "memberRegister": "Member Register",
+    "description": "Secure access for church updates and admin features.",
+    "registerDescription": "Create a member account to stay connected with church updates.",
+    "signedIn": "Signed in as {{name}}.",
+    "member": "member",
+    "name": "Full Name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "noAccount": "Do not have an account?",
+    "alreadyAccount": "Already have an account?",
+    "createAccount": "Create Account",
+    "loginSuccess": "Login successful.",
+    "loginFailed": "Login failed. Please check your email and password.",
+    "registerSuccess": "Registration successful.",
+    "registerFailed": "Registration failed. Please try again.",
+    "passwordMismatch": "Passwords do not match."
+  },
+  "common": {
+    "notice": "Notice"
+  },
+  "member": {
+    "eyebrow": "Welcome",
+    "title": "Member Dashboard",
+    "description": "View notifications, announcements, events, and available quizzes.",
+    "quick": {
+      "announcements": "Read church updates.",
+      "events": "See upcoming programs.",
+      "quiz": "Attempt available Bible quizzes."
+    },
+    "recentAnnouncements": "Recent Announcements",
+    "recentAnnouncementsDesc": "Latest updates from the church.",
+    "upcomingEvents": "Upcoming Events",
+    "upcomingEventsDesc": "Services and programs coming soon.",
+    "availableQuizzes": "Available Quizzes",
+    "availableQuizzesDesc": "Test your Bible knowledge.",
+    "notifications": "Notifications",
+    "notificationsDesc": "Latest updates published by the church.",
+    "viewAll": "View all",
+    "open": "Open",
+    "noNotifications": "No notifications yet."
+  }
+}
